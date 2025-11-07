@@ -1,0 +1,5 @@
+Todos
+
+1. Look at exsting cache code for the major download files.  When downloading, save a cache version of the data with timestamp.  On next run, if within certain number of hours, use cache copy instead of redownloading.  Maybe add a selector to force downloading.  
+
+Step 2 - update text from "remove zero quantities and remove duplicates".   To something like "Clean Up Buylist for processing".  Add selectors switches, defaul on, for "Remove any zero quantity items in Buylist" and "Ignore records in the existing mapping table".  Maybe add a "delete existing mapping table, to allow rebuild"
